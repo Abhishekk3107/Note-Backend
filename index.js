@@ -18,7 +18,7 @@ try {
 
 // Routing Middleware
 app.use(express.json())
-app.use(cors())
+app.use(cors('https://note-frontend-chi.vercel.app/'))
 app.use("/api/v1/noteapp", noteRoutes)
 
 app.listen(port, () => {
